@@ -72,11 +72,11 @@
     "@types/node": "^22.9.0",
     "bunchee": "5.6.1",
     "llamaindex": "workspace:*",
-    "next": "15.0.2",
+    "next": "15.5.18",
     "rollup": "^4.24.4",
     "tsx": "^4.19.0",
     "typescript": "^5.6.3",
-    "vitest": "^2.1.4",
+    "vitest": "^3.2.6",
     "webpack": "^5.94.0"
   }
 }
